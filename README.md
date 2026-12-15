@@ -1,6 +1,6 @@
 # Meta Ads by PaidSync.ai: Facebook and Instagram ads skills for Claude
 
-Seven Meta Ads skills that audit, fix and build Facebook and Instagram ad accounts: a full account audit, a creative fatigue screen, an audience overlap check, a pixel and Conversions API check, a campaign build, a budget and bid review, and a lead ads review. Each one works from the Ads Manager exports you already have, or live from your Meta ad account through the PaidSync connector this plugin brings. Every skill says plainly what the data cannot prove.
+Seven Meta Ads skills that audit, fix and build Facebook and Instagram ad accounts: a full account audit, a creative fatigue screen, an audience overlap check, a pixel and Conversions API check, a campaign build, a budget and bid review, and a lead ads review. Each one works from the exports you already have (Ads Manager, Events Manager, and your own CRM or shop counts where a check needs them), or live from your Meta ad account through the PaidSync connector this plugin brings. Every skill says plainly what the data cannot prove.
 
 They work in claude.ai, Claude Code, Codex, Cursor and any agent that reads `SKILL.md` files. Sample exports are in `samples/`.
 
@@ -32,8 +32,8 @@ Then ask in plain words, for example "Audit my Meta ads" or "Which of my Faceboo
 | [`meta-creative-fatigue`](skills/meta-creative-fatigue/SKILL.md) | "Are my ads tired?" | Each ad's first and second half compared, Meta's own fatigue flag and rankings when live, and a refresh order |
 | [`meta-audience-overlap`](skills/meta-audience-overlap/SKILL.md) | "Are my ad sets competing?" | Pairs of ad sets aimed at the same people, the delivery symptoms, and the smallest exclusion or merge that separates them |
 | [`meta-pixel-capi-check`](skills/meta-pixel-capi-check/SKILL.md) | "Is my pixel working?" | Each key event received, browser against Conversions API, deduplication, match quality with Meta's fixes, and a check against your own sales |
-| [`meta-campaign-build`](skills/meta-campaign-build/SKILL.md) | "Build a Meta campaign" | Objective, event, budget and bid, ad sets, ads with copy counted to the limits and a test plan, built paused after one preview |
-| [`meta-budget-bid-review`](skills/meta-budget-bid-review/SKILL.md) | "Will I overspend on Meta?" | Month-end pacing, budget spread against results, bid strategy against history, and budget moves sized to avoid resetting learning |
+| [`meta-campaign-build`](skills/meta-campaign-build/SKILL.md) | "Build a Meta campaign" | Objective, event, budget and bid, ad sets, ads with copy counted to the limits and a test plan, built paused, each part after its own preview |
+| [`meta-budget-bid-review`](skills/meta-budget-bid-review/SKILL.md) | "Will I overspend on Meta?" | Month-end pacing, budget spread against results, bid strategy against history, and budget moves in cautious steps that reduce the risk of resetting learning |
 | [`meta-lead-ads`](skills/meta-lead-ads/SKILL.md) | "My Facebook leads are bad" | Cost per qualified lead and per customer by form and ad, form design, the CRM path, and feeding lead quality back to Meta |
 
 If an agent picks the wrong one, name the skill in your question.
@@ -48,7 +48,7 @@ If an agent picks the wrong one, name the skill in your question.
 
 ## Do it live with PaidSync (optional)
 
-Every skill here works from files and stays useful without anything else. With the PaidSync connector this plugin brings, the same skills read your Meta ad account directly, so you can skip the exports: ask "Audit my Meta ads" and the skill reads the live account. A skill makes a change only through the connector, shows it as a preview first and makes it only after you approve it. PaidSync has a free plan and paid plans.
+Every skill here works from files and stays useful without anything else. With the PaidSync connector this plugin brings, the same skills read your Meta ad account directly, so you can skip the exports: ask "Audit my Meta ads" and the skill reads the live account. A skill makes a change only through the connector: it tells you the exact change first and makes it only after you approve it. PaidSync has a free plan and paid plans.
 
 - **Claude (web, desktop or mobile):** the connector comes with this plugin; sign in to PaidSync when Claude asks and connect your Meta ad account. Without the plugin: Customize, then Connectors, click +, search PaidSync and click Connect.
 - **ChatGPT:** open Plugins in the sidebar and search PaidSync.

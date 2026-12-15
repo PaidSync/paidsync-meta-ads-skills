@@ -9,7 +9,7 @@ metadata:
 
 # Meta budget and bid review
 
-A review of where Meta money goes and how it is bid, ending in a short list of budget and bid moves sized so they help rather than reset learning.
+A review of where Meta money goes and how it is bid, ending in a short list of budget and bid moves in cautious steps that reduce the risk of resetting learning.
 
 ## What to ask for
 
@@ -21,7 +21,7 @@ A review of where Meta money goes and how it is bid, ending in a short list of b
 
 ## Checks
 
-1. **Pacing.** Spend this month so far, the month-end projection from the daily budgets switched on now, and the gap to the monthly budget. Daily budgets are averages, so a day can run above them. Read lifetime budgets and campaign end dates separately and add what they will still spend this month. Say the dates behind it, and give no overspend verdict when budget type or end dates are unknown.
+1. **Pacing.** Spend this month so far, the month-end projection from the daily budgets switched on now, and the gap to the monthly budget. Daily budgets are averages, so a day can run above them. Read lifetime budgets and campaign end dates separately and add a labelled estimate of what they may still spend this month (the remaining lifetime budget spread over the days left to the end date, given as a range, since Meta's daily spend on a lifetime budget varies). Say the dates behind it, and give no overspend verdict when budget type or end dates are unknown.
 2. **Where the budget sits.** Campaign budgets or ad set budgets, and whether that fits: several ad sets with the same goal on separate small budgets each too small to learn is the common case to merge under one campaign budget.
 3. **Spend against results.** Each campaign and ad set: spend share against result share, and cost per result or return against the target. Move money toward the ones beating the target with room to spend (still delivering their full budget), away from those missing it with enough spend to judge (at least three times the target cost per result).
 4. **Bid strategy.** Highest volume (no cap) is the default. A cost per result goal or bid cap set below what the account has recently achieved throttles delivery; check spend against budget for ad sets with a cap. A ROAS goal needs purchase value tracked and a steady purchase history; say how many purchases it rests on.
