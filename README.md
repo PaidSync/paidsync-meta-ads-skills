@@ -1,4 +1,4 @@
-# Meta Ads by PaidSync.ai: Facebook and Instagram ads skills for Claude
+# Meta Ads Skills by PaidSync.ai: Facebook and Instagram ads skills for Claude
 
 Seven Meta Ads skills that audit, fix and build Facebook and Instagram ad accounts: a full account audit, a creative fatigue screen, an audience overlap check, a pixel and Conversions API check, a campaign build, a budget and bid review, and a lead ads review. Each one works from the exports you already have (Ads Manager, Events Manager, and your own CRM or shop counts where a check needs them), or live from your Meta ad account through the PaidSync connector this plugin brings. Every skill says plainly what the data cannot prove.
 
