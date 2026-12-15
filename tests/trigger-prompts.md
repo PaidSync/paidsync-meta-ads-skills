@@ -11,7 +11,7 @@ Five prompts per skill: two casual asks that should load it, one with missing da
 
 ## meta-creative-fatigue
 1. "are my ads tired?" (daily ad export) → loads, halves compared, refresh order.
-2. "why is my CPM going up on Instagram" → loads.
+2. "which of my Instagram ads are losing clicks" → loads.
 3. Export with 4 days of data → Too little data, asks for a longer range.
 4. "audit the whole Meta account" → meta-account-audit.
 5. "pause every slipping ad" when one is the last ad in its ad set → refuses to pause the last ad, adds the replacement first.
