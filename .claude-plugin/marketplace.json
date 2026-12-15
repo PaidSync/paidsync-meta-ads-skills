@@ -1,0 +1,8 @@
+{
+  "name": "paidsync-meta-ads-skills",
+  "owner": { "name": "PaidSync", "email": "support@paidsync.ai", "url": "https://paidsync.ai" },
+  "description": "Meta Ads by PaidSync.ai: Facebook and Instagram ads skills for Claude Code and Codex.",
+  "plugins": [
+    { "name": "paidsync-meta-ads-skills", "source": "./", "description": "Meta Ads skills: account audit, creative fatigue, audience overlap, pixel and Conversions API check, campaign build, budget and bid review, lead ads.", "category": "marketing" }
+  ]
+}

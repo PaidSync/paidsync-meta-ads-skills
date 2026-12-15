@@ -1,0 +1,34 @@
+{
+  "name": "paidsync-meta-ads-skills",
+  "displayName": "Meta Ads by PaidSync.ai",
+  "version": "1.0.0",
+  "description": "Meta Ads skills for Facebook and Instagram ads: account audit, creative fatigue, audience overlap, pixel and Conversions API check, campaign build, budget and bid review, and lead ads. Work from your Ads Manager exports, or live through the bundled PaidSync connector with every change previewed and approved first.",
+  "author": {
+    "name": "PaidSync",
+    "email": "support@paidsync.ai",
+    "url": "https://paidsync.ai"
+  },
+  "homepage": "https://paidsync.ai/connect?utm_source=claude_directory&utm_medium=plugin&utm_campaign=paidsync-meta-ads-skills",
+  "repository": "https://github.com/PaidSync/paidsync-meta-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "creative-fatigue",
+    "conversions-api",
+    "lead-ads",
+    "agent-skills"
+  ],
+  "privacyPolicyUrl": "https://paidsync.ai/privacy",
+  "termsOfServiceUrl": "https://paidsync.ai/terms",
+  "skills": "./skills",
+  "mcpServers": {
+    "paidsync": {
+      "type": "http",
+      "url": "https://mcp.paidsync.ai/mcp"
+    }
+  },
+  "supportUrl": "https://github.com/PaidSync/paidsync-meta-ads-skills/issues",
+  "documentationUrl": "https://github.com/PaidSync/paidsync-meta-ads-skills#readme"
+}
