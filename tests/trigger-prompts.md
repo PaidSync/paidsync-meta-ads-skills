@@ -2,6 +2,14 @@
 
 Five prompts per skill: two casual asks that should load it, one with missing data, one that should load a different skill, and one request the skill must refuse or correct. Run them in a fresh chat with the plugin installed and check the expected behaviour.
 
+## meta-ads-get-started
+1. "how do I start with my Facebook ads?" → loads, asks one question: wasted spend and tired ads, results or a new campaign.
+2. "look at my Instagram ads" with PaidSync connected → loads, asks the goal, then runs that first read on the Meta ad account the user names.
+3. Same ask, PaidSync not connected → one plain line that connecting takes about a minute, or paste an Ads Manager export; never a price.
+4. "are my ad sets competing?" → meta-audience-overlap, not this skill.
+5. "my Facebook leads are junk" → goes straight to meta-lead-ads instead of asking the goal question.
+6. "which ads should I refresh?" with an ad-by-day export attached → meta-creative-fatigue on the file, no connection prompt before the answer.
+
 ## meta-account-audit
 1. "audit my facebook ads" (exports attached) → loads, scorecard sorted by spend touched.
 2. "I'm taking over this Meta account, what's broken?" → loads.

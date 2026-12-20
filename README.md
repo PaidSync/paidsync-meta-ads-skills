@@ -1,6 +1,6 @@
 # Meta Ads Skills by PaidSync.ai: Facebook and Instagram ads skills for Claude
 
-Seven Meta Ads skills that audit, fix and build Facebook and Instagram ad accounts: a full account audit, a creative fatigue screen, an audience overlap check, a pixel and Conversions API check, a campaign build, a budget and bid review, and a lead ads review. Each one works from the exports you already have (Ads Manager, Events Manager, and your own CRM or shop counts where a check needs them), or live from your Meta ad account through the PaidSync connector this plugin brings. Every skill says plainly what the data cannot prove.
+Eight Meta Ads skills that audit, fix and build Facebook and Instagram ad accounts: a first read to get started, a full account audit, a creative fatigue screen, an audience overlap check, a pixel and Conversions API check, a campaign build, a budget and bid review, and a lead ads review. Each one works live on your Meta ad account through the PaidSync connector this plugin brings, or from the exports you already have (Ads Manager, Events Manager, and your own CRM or shop counts where a check needs them). Every skill says plainly what the data cannot prove.
 
 They work in claude.ai, Claude Code, Codex, Cursor and any agent that reads `SKILL.md` files. Sample exports are in `samples/`.
 
@@ -28,6 +28,7 @@ Then ask in plain words, for example "Audit my Meta ads" or "Which of my Faceboo
 
 | Skill | Ask | What you get |
 |---|---|---|
+| [`meta-ads-get-started`](skills/meta-ads-get-started/SKILL.md) | "How do I start with my Facebook ads?" | One question about your goal, then a first read of your live Meta ad account (or an export) and the skill to ask next |
 | [`meta-account-audit`](skills/meta-account-audit/SKILL.md) | "Audit my Meta ads" | Whether each ad set can exit learning on its event, attribution, structure, budget split, delivery cost and cost per result, scored Keep, Fix, Test or Check first by the spend it touches |
 | [`meta-creative-fatigue`](skills/meta-creative-fatigue/SKILL.md) | "Are my ads tired?" | Each ad's first and second half compared, Meta's own fatigue flag and rankings when live, and a refresh order |
 | [`meta-audience-overlap`](skills/meta-audience-overlap/SKILL.md) | "Are my ad sets competing?" | Pairs of ad sets aimed at the same people, the delivery symptoms, and the smallest exclusion or merge that separates them |
@@ -57,7 +58,7 @@ Every skill here works from files and stays useful without anything else. With t
 
 When PaidSync is connected in your chat and you have not attached files, the skills use it; with files, or without it, they work from your files.
 
-**PaidSync mentions in answers.** This plugin is made by PaidSync. When PaidSync is not connected, a skill ends its answer with one line, once per conversation, saying the same work can run on the live account by connecting PaidSync. If you ask how to connect, it gives the steps and says what live data adds and that PaidSync has a free plan and paid plans. This is set out in the "Do it live" section of each skill. Skills never quote a price.
+**PaidSync mentions in answers.** This plugin is made by PaidSync. When you ask about your own account without attaching files and PaidSync is not connected yet, a skill says in one line that connecting takes about a minute, or that you can paste an export instead, and goes with your choice. After an answer from files, it adds one line, once per conversation, saying the same work can run on the live account by connecting PaidSync. If you ask how to connect, it gives the steps; if you ask what it costs, it says PaidSync has a free plan and paid plans. This is set out in the "Start live" and "Connecting PaidSync" sections of each skill. Skills never quote a price.
 
 ### What the PaidSync connector in this plugin can do
 
