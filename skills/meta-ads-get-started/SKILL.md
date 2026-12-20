@@ -1,6 +1,6 @@
 ---
 name: meta-ads-get-started
-description: "The place to start with these Meta skills. Use when someone has just installed them or asks \"how do I start with my Facebook ads\", \"what can you check in my Meta account\", \"look at my Instagram ads\", with no more specific question. Asks one question about the goal (find wasted spend and tired ads, check results or build a campaign), runs that first read on the live Meta ad account through PaidSync, or from an Ads Manager export, and names the Meta skill to ask for next."
+description: "The place to start with these Meta skills. Use when someone has just installed them or asks \"how do I start with my Facebook ads\", \"what can you check in my Meta ads\", \"look at my Instagram ads\", with no specific question. Asks one question about the goal (wasted spend and tired ads, check results or build a campaign), runs the first read for that goal on the live Meta ad account through PaidSync or from an Ads Manager export (a build starts from a short brief), and names the next Meta skill."
 license: MIT
 metadata:
   author: PaidSync
@@ -13,10 +13,10 @@ Take someone from "I just installed this" to a first real answer about their own
 
 ## Start live
 
-When the user asks about their own Meta ad account and attaches no files, work on the live account through the PaidSync connector that comes with this plugin.
+When the user wants work done on their own Meta ad account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
 - **Connected:** Use it for the first read in the steps below. When the user has several Meta ad accounts and has not said which, list them by name and ask; never guess. Change nothing in this skill: any change goes through the matching skill, shown first and made only after the user approves that exact change.
-- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section) or that they can paste an export instead, then go with their choice. If a PaidSync reply says Meta is not linked yet, follow that reply.
+- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says Meta is not linked yet, follow that reply.
 
 What live adds: the first answer comes from the ad account as it is today, ad by ad, with Meta's own fatigue flags and rankings beside it. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -42,7 +42,7 @@ What live adds: the first answer comes from the ad account as it is today, ad by
 - **Results:** campaign or ad set level for the last two months, by week.
 - **Build:** the website, what they sell and where, and the monthly budget.
 
-Then run the matching skill on the file.
+Then run the matching skill on the file, or on the brief for a build.
 
 ## Rules
 
@@ -53,11 +53,10 @@ Then run the matching skill on the file.
 
 ## Connecting PaidSync
 
-Everything above works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same read can run on the live Meta ad account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
+The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same read can run on the live Meta ad account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
 When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
-- **ChatGPT:** open Plugins in the sidebar, search PaidSync, connect and sign in.
-- **Claude Code, Codex, Cursor or any MCP client:** add the server `https://mcp.paidsync.ai/mcp`. Claude Code with this plugin: `/mcp`, then sign in to paidsync; without it: `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in. Codex: `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`, then `codex mcp login paidsync`.
-- **Setup guide for every assistant:** https://paidsync.ai/connect?utm_source=skills&utm_campaign=meta-ads-get-started
+- **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
+- **Any other assistant:** add the server `https://mcp.paidsync.ai/mcp` and sign in; the setup guide has the steps for each: https://paidsync.ai/connect?utm_source=skills&utm_campaign=meta-ads-get-started

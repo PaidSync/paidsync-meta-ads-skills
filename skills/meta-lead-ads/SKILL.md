@@ -4,7 +4,7 @@ description: "Reviews and builds Meta lead ads (instant forms), live through Pai
 license: MIT
 metadata:
   author: PaidSync
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Meta lead ads review
@@ -13,10 +13,10 @@ A review of Meta lead ads from the click to the sale, so the user optimises for 
 
 ## Start live
 
-When the user asks about their own Meta ad account and attaches no files, work on the live account through the PaidSync connector that comes with this plugin.
+When the user wants work done on their own Meta ad account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
-- **Connected:** Use it for the same review: ask which Meta ad account when there are several and which dates, read the Page's lead forms and the lead results per ad for the period, take the CRM counts from the user, and review them with the rules below. A new form is shown as a preview and created only after the user approves it (a form shows to no one until an ad uses it); a new campaign and its ads are shown as previews and created paused only after the user approves that exact change; a test lead is sent only after the user approves it, since it reaches any CRM connected to the form. Show each proposed change first, and make it only after the user approves that exact change.
-- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section) or that they can paste an export instead, then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **Connected:** Use it for the same review: ask which Meta ad account when there are several and which dates, read the Page's lead forms and the lead results per ad for the period, take the CRM counts from the user, and review them with the rules below. A new form is shown as a preview and created only after the user approves it (a form shows to no one until an ad uses it); a new campaign and its ads are shown as previews and created paused only after the user approves that exact change; a test lead is sent only after the user approves it, since it reaches any CRM connected to the form. Show each proposed change first, and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which ad account when there are several).
+- **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads the lead forms and the lead results per ad and form straight from Meta, creates a new instant form, and a lead campaign paused, each after its own preview, and can send a test lead through the form to check the CRM path. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -57,11 +57,10 @@ What live adds: PaidSync reads the lead forms and the lead results per ad and fo
 
 ## Connecting PaidSync
 
-Everything above works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same review can run on the live Meta ad account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
+The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same review can run on the live Meta ad account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
 When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
-- **ChatGPT:** open Plugins in the sidebar, search PaidSync, connect and sign in.
-- **Claude Code, Codex, Cursor or any MCP client:** add the server `https://mcp.paidsync.ai/mcp`. Claude Code with this plugin: `/mcp`, then sign in to paidsync; without it: `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in. Codex: `codex mcp add paidsync --url https://mcp.paidsync.ai/mcp`, then `codex mcp login paidsync`.
-- **Setup guide for every assistant:** https://paidsync.ai/connect?utm_source=skills&utm_campaign=meta-lead-ads
+- **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
+- **Any other assistant:** add the server `https://mcp.paidsync.ai/mcp` and sign in; the setup guide has the steps for each: https://paidsync.ai/connect?utm_source=skills&utm_campaign=meta-lead-ads
