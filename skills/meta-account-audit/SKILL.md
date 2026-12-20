@@ -16,7 +16,7 @@ A full health check of a Meta ad account, built from Ads Manager exports or the 
 When the user wants work done on their own Meta ad account, has attached no files and has not asked to work from exports, use the live account through the PaidSync connector this plugin brings. Questions about exports or files go to the files path below.
 
 - **Connected:** Use it for the same audit: ask which Meta ad account when there are several and which dates, read the campaigns, ad sets with their optimisation event, budget and learning phase, ad results for the last thirty days, the results split by attribution window and the account's change history, and score every finding with the rules below. Show each proposed change first, and make it only after the user approves that exact change. Do not ask for exports; ask only for what the account cannot tell you (the goal, the target, which ad account when there are several).
-- **PaidSync not in this chat yet:** say only one plain line: connecting PaidSync takes about a minute (steps below), or they can paste an export. Then stop until they choose; ask for nothing else first. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
+- **PaidSync not in this chat yet:** say only one plain line: connecting PaidSync takes about a minute, or they can paste an export. Put no steps, links or commands in that line. Then stop until they choose; ask for nothing else first. Never say you tried to connect or reconnect. If a PaidSync reply says a platform is not linked yet, follow that reply.
 
 What live adds: PaidSync reads campaigns, ad sets with their learning phase, ads, results split by attribution window and the account's change history straight from Meta, so the audit covers what exports leave out. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
@@ -59,6 +59,7 @@ What live adds: PaidSync reads campaigns, ad sets with their learning phase, ads
 - A check without data is "not checked", never a pass.
 - Cost per result for part of a campaign or account comes from that part's own spend and results, never the whole average; name the rows used.
 - Never propose pausing the last active ad in an ad set.
+- Name each item at its own level, taken from its own column: an ad by its ad name, an ad set by its ad set name. To stop one ad, say pause that ad, never its ad set.
 - Leave the last seven days out of cost per result comparisons, or say results may still arrive.
 
 ## Connecting PaidSync
@@ -68,5 +69,5 @@ The files path works from exported files and needs nothing else. After an answer
 When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
-- **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
+- **Claude Code:** run `/mcp`, then sign in to paidsync; this plugin already adds the connector.
 - **Any other assistant:** add the server `https://mcp.paidsync.ai/mcp` and sign in; the setup guide has the steps for each: https://paidsync.ai/connect?utm_source=skills&utm_campaign=meta-account-audit
