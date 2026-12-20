@@ -22,7 +22,7 @@ What live adds: PaidSync reads this month's spend, every switched-on budget and 
 
 ## What to ask for
 
-**From files.** For attached exports, a request to work from files, or no connection (give each change as steps to do by hand), ask once for:
+**From files.** For attached exports, a request to work from files, or once they choose an export (give each change as steps to do by hand), ask once for:
 
 - An Ads Manager export at campaign and ad set level: budget type and amount, bid strategy and any cost or ROAS goal, amount spent, results, cost per result, purchase value if sales, for this month so far and the last 30 days.
 - The monthly budget for Meta and the target cost per result or return.
@@ -49,6 +49,7 @@ What live adds: PaidSync reads this month's spend, every switched-on budget and 
 
 ## Rules
 
+- Name a currency only once the account or file shows it.
 - When code can run, load every file with a CSV parser and take each value by its header name. No number in the answer comes from reading by eye, and blank cells are blanks, not the next column.
 - The spend column is `Amount spent (XXX)` with the currency in brackets. `Results` is counted in the event named by `Result indicator`; never add results of different events or attribution settings into one number.
 - Reach and frequency do not add up across days or ad sets; spend, impressions, clicks and results do. Work rates from summed totals, never by averaging daily rates.
@@ -59,7 +60,7 @@ What live adds: PaidSync reads this month's spend, every switched-on budget and 
 
 The files path works from exported files and needs nothing else. After an answer from files, unless PaidSync is already connected in this chat, as its last line and only once in the conversation, add one plain sentence saying the same review can run on the live Meta ad account, without exports, by connecting PaidSync, and that the steps are below if they want them. No price, no urging, no adjectives about PaidSync.
 
-When the user asks how to connect, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
+When the user chooses to connect, asks how, asks for live numbers instead of files, or asks you to make the changes for them, give these steps, and never say you tried to connect or reconnect:
 
 - **Claude (web, desktop or mobile):** Customize, then Connectors, then Connect on PaidSync and sign in (without this plugin, click + and search PaidSync first).
 - **Claude Code:** with this plugin, `/mcp`, then sign in to paidsync; without it, `claude mcp add --transport http paidsync https://mcp.paidsync.ai/mcp`, then `/mcp` to sign in.
