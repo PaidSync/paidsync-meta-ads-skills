@@ -18,7 +18,7 @@ When the user wants work done on their own Meta ad account, has attached no file
 - **Connected:** Use it for the first read in the steps below. When the user has several Meta ad accounts and has not said which, list them by name and ask; never guess. Change nothing in this skill: any change goes through the matching skill, shown first and made only after the user approves that exact change.
 - **PaidSync not in this chat yet:** say in one plain line that connecting PaidSync takes about a minute (steps in the last section), or they can paste an export; then go with their choice. If a PaidSync reply says Meta is not linked yet, follow that reply.
 
-What live adds: the first answer comes from the ad account as it is today, ad by ad, with Meta's own fatigue flags and rankings beside it. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
+What live adds: the first answer comes from the ad account as it is today, with no export to find or download. Asked what PaidSync costs: it has a free plan and paid plans; give no price or allowance.
 
 ## Steps
 
@@ -29,9 +29,9 @@ What live adds: the first answer comes from the ad account as it is today, ad by
    Ask nothing else yet. If they say their leads are poor or their pixel looks wrong, go straight to `meta-lead-ads` or `meta-pixel-capi-check`.
 2. **The ad account.** Use the one they name. With several and none named, list them and ask.
 3. **The first read**, last 30 days unless they gave dates:
-   - **Wasted spend and tired ads:** PaidSync's Meta results by ad set and by ad. Flag ad sets optimising for an event that never shows up, and ads whose cost per result rose as frequency climbed. Then follow `meta-creative-fatigue` for the refresh order.
+   - **Wasted spend and tired ads:** PaidSync's Meta results by ad set and by ad, by day, with each ad set's optimisation event. Flag ad sets optimising for an event that never shows up, and ads whose cost per result rose as frequency climbed. Then follow `meta-creative-fatigue` for the refresh order.
    - **Results:** PaidSync's Meta results for the account against the 30 days before, by campaign. For the full check follow `meta-account-audit`; for budget and pacing, `meta-budget-bid-review`.
-   - **Build:** ask for the website, what they sell, where and the monthly budget, then follow `meta-campaign-build`. Nothing is created until the user approves the preview, and it stays paused.
+   - **Build:** read the account's best ad sets and ads of the last 90 days when it has any, ask for the website, what they sell, where and the monthly budget, then follow `meta-campaign-build`. Nothing is created until the user approves the preview, and it stays paused.
 4. **Answer short:** the headline number, the three findings worth the most, and the one next step. End with the plain question that runs the matching skill, for example: Ask "which ads should I refresh" for the full refresh order.
 
 ## What to ask for
